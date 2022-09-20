@@ -6,3 +6,4 @@ Welcome to the Mecatronica-2022-2023 wiki!
 
 **Este texto esta en negrita**  
 
+![](https://github.com/bb6698/Mecatronica-2022-2023/raw/main/Logo-urjc.png)
