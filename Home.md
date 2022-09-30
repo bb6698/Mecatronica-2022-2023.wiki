@@ -9,5 +9,3 @@ Me encanta los robotitos y la programación, aprender cada día cosas nuevas me 
 Espero que os guste el crecimiento y el aprendizaje que se realizara en este repositorio durante estos 3 meses. 
 
 ¡Bienvenidos! 
-
-![] (https://i.gifer.com/XmuP.gif)
