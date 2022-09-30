@@ -1,4 +1,4 @@
-**¡Bienvenido a mi wiki de Mecátronica! **
+**¡Bienvenido a mi wiki de Mecátronica!**
 
 # Presentación
 
