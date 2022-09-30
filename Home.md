@@ -1,9 +1,13 @@
-Welcome to the Mecatronica-2022-2023 wiki!
+¡Bienvenido a mi wiki de Mecátronica! 
 
-# Encabezado de nivel 1 de mi wiki
+# Presentación 
 
- Esto es una prueba 
+¡Hola! Soy Barbara pero me suelen conocer por mi nombre artístico bb6. Soy estudiante del **Grado de Ingeniería Robótica Software** de 4º Curso (por fin acabo esta tortura jajaja). A lo largo de la carrera he aprendido a programar en varios lenguajes, por ejemplo Python, Java, C, C++. También he trabajado con los middleware **ROS** y **ROS2**, y simuladores como **Gazebo**, **Pybullet**. 
 
-**Este texto esta en negrita**  
+Me encanta los robotitos y la programación, aprender cada día cosas nuevas me hace crecer intelectualmente y desarrollar nuevas capacidades.
 
-![](https://github.com/bb6698/Mecatronica-2022-2023/raw/main/Logo-urjc.png)
+Espero que os guste el crecimiento y el aprendizaje que se realizara en este repositorio durante estos 3 meses. 
+
+¡Bienvenidos! 
+
+![] (https://i.gifer.com/XmuP.gif)
