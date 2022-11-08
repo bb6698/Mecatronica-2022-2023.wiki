@@ -18,7 +18,8 @@ A parte de realizar 2 retos, también quise realizar varios retos personales de 
 Como hace poco fue halloween quise recrear una calabaza de halloween pero algo cute :jack_o_lantern:
 ![calabaza svg 2022_11_03_22_50_03 0](https://user-images.githubusercontent.com/73492480/200635732-645b6b3d-6843-4217-bac0-bcf2a80d1fdb.svg)
 ### Milk and Mocha
-Recree también 2 ositos amorosos que me hacia mucha ilusión hacerlo ya que tiene un valor personal muy importante para mi
+Recree también 2 ositos amorosos que me hacia mucha ilusión hacerlo ya que tiene un valor personal 
+muy importante para mi
 ![milk_mocha](https://user-images.githubusercontent.com/73492480/200636120-23c7390d-aa87-4ed0-9462-f0621945d6e0.svg)
 
 # Conclusión
