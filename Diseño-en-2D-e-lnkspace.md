@@ -25,3 +25,4 @@ muy importante para mi
 # Conclusión
 Esta herramienta esta bastante chula y divertida para realizar bocetos iniciales que luego lleguen a ser reconstruidos en 3D o proyectos.. Aunque el dibujo vectorial ya sabia de su existencia, porque hace tiempo estuve viendo la aplicación de Illustrator que es una aplicación de Adobe en donde también puedes realizar dibujos vectoriales pero creo que es una herramienta más de alto nivel que Inspake. Pero no se puede despreciar tampoco el trabajo de la aplicación Inspake 
 
+![](https://media.giphy.com/media/DBW3BniaWrFo4/giphy.gif)
