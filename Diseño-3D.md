@@ -52,6 +52,30 @@ Una vez tenido esto abierto se podria rotar varios objetos hasta tener este resu
 ![image](https://user-images.githubusercontent.com/73492480/200646952-1f7dccda-56a5-4a68-bcbe-c08897fc76b9.png)
 
 # Geometría Constructiva 
+Ahora construiremos piezas a partir de geometría constructiva, lo realizaremos con figuras sencillas: ciclindros, cubos, esferas.. etc. 
+## Reto 3: Pieza de mecano
+Para diseñar esta pieza partiremos de un cubo, y le iremos dimensionando con las dimensiones correspondientes: x = 50 mm, y = 10 mm y z = 3 mm 
+
+Después tener la base hecha, insertaremos un cilindro en el centro de la pieza y copiaremos los demás cilindros con una distancia de 10 mm, dicha distancia será configurada.
+
+Realizaremos la operación **"Extruir"** con esto conseguimos que el cilindro se una a la base dejando un hueco que es lo que queremos conseguir. 
+
+Extruimos los demás ciclindros y obtenemos la pieza final: 
+
+![image](https://user-images.githubusercontent.com/73492480/201064714-d3955f35-3d0d-48a9-9e9b-50f0a6933752.png)
+
+## Reto 4: Portapendrives
+Para realizar el portapendrives, seguiremos el mismo proceso que el reto 3, pero para construir los huecos cúbicos nos basaremos en cubos en vez de cilindros. 
+
+Y contando que las dimensiones son distintas 
+
+![PortaLapices](https://user-images.githubusercontent.com/73492480/201065217-2630492f-f11b-42ff-aa47-babe858a69d1.png)
+
+
+
+
+
+
 
 
   
